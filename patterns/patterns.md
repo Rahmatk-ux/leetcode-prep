@@ -1,6 +1,4 @@
-# DSA Patterns Reference — Goldman Sachs Prep
-**Language:** C++ | **Started:** March 2026 | **Target:** 300 problems by June 30
-
+# DSA Patterns Reference
 ---
 
 ## PROGRESS TRACKER
@@ -20,8 +18,6 @@
 | Greedy | 0/15 | ⬜ |
 | Backtracking | 0/15 | ⬜ |
 | Goldman-tagged | 0/10 | ⬜ |
-
-**Total: 32 / 300**
 
 ---
 
